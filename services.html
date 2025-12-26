@@ -1,0 +1,364 @@
+<services.html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursos & Serviços | CFTP Instrução & Inovação</title>
+    
+    <link rel="stylesheet" href="css/style.css"> 
+</head>
+
+<nav><header>
+    <div class="container">
+        <img src="imagens/logo.jpeg" style="height: 100px; width: auto; margin-right: 20px;">
+        <div class="logo">CFTP Instrução & Inovação</div>
+        
+        <button class="menu-toggle" aria-label="Abrir Menu">
+            &#9776; </button>
+
+        <nav id="main-nav">
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">Sobre Nós</a></li>
+                <li><a href="services.html">Cursos & Serviços</a></li>
+                <li><a href="contact.html">Contato</a></li>
+            </ul>
+        </nav>
+    </div>
+</header></nav>
+<body>
+
+    <main>
+        
+        <section id="services-hero" class="bg-primary">
+            <div class="container" style="padding: 3rem 2rem;">
+                <h1>Nossa Oferta Completa de Instrução e Inovação</h1>
+                <p>Encontre o curso ou a solução que levará sua carreira ou sua empresa ao próximo nível.</p>
+            </div>
+        </section>
+
+        <section id="instruction-courses">
+            <div class="container">
+                <h2>🎓 Instrução Técnica de Ponta</h2>
+                <p class="section-description">Programas intensivos e práticos nas áreas mais exigidas pelo mercado de trabalho.</p>
+                
+                <div class="card-grid">
+                    
+                    <div class="card">
+                        <h3>Segurança e Saúde Comportamental</h3>
+                        <p>Identificar riscos, adoptar atitudes seguras e promover uma cultura de prevenção baseada em comportamento responsável e colectivo.</p>
+                        <p style="margin-top: 10px; color: var(--secondary-color); font-weight: bold;">Duração: 40h</p>
+                        <a href="contact.html" class="btn btn-primary">Inscreva-se</a>
+                    </div>
+                    
+                    <div class="card">
+                        <h3>Eletrotécnica</h3>
+                        <p>Instalações elétricas, manutenção preventiva, diagnóstico técnico e aplicação segura da eletrotécnica em ambientes residenciais, comunitários e institucionais.</p>
+                        <p style="margin-top: 10px; color: var(--secondary-color); font-weight: bold;">Duração: 40h</p>
+                        <a href="contact.html" class="btn btn-primary">Inscreva-se</a>
+                    </div>
+                    
+                    <div class="card">
+                        <h3>Liderança e Gestão de Pessoas</h3>
+                        <p>Desenvolva habilidades de liderança ágil e maximize a performance de equipes multidisciplinares.</p>
+                        <p style="margin-top: 10px; color: var(--secondary-color); font-weight: bold;">Duração: 10h</p>
+                        <a href="contact.html" class="btn btn-primary">Inscreva-se</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="innovation-consulting" class="bg-light">
+            <div class="container">
+                <h2>💡 Consultoria e Soluções em Inovação</h2>
+                <p class="section-description">Serviços customizados para empresas que buscam modernização, eficiência e crescimento.</p>
+                
+                <div class="card-grid">
+                    
+                    <div class="card">
+                        <h3>Transformação Digital</h3>
+                        <p>Análise de processos e implementação de tecnologias para digitalizar e otimizar a operação da sua empresa.</p>
+                        <a href="contact.html" class="btn btn-secondary">Detalhes</a>
+                    </div>
+                    
+                    <div class="card">
+                        <h3>Metodologias Ágeis In-Company</h3>
+                        <p>Treinamentos personalizados para integrar Scrum e Kanban nas suas equipes internas.</p>
+                        <a href="contact.html" class="btn btn-secondary">Detalhes</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="custom-service-cta">
+            <div class="container">
+                <h2>Não Encontrou o que Procura?</h2>
+                <p>Oferecemos soluções de instrução e consultoria 100% personalizadas para atender às suas necessidades específicas.</p>
+                <a href="contact.html" class="btn btn-primary">Solicitar Orçamento Personalizado</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 CFTP Instrução & Inovação. Todos os direitos reservados. | Endereço: Bairro Central, Nampula, Moçambique | Telefone: (+258) 84 905 8629/ 87 304 2242</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+<style>/* ------------------------------------------- */
+/* 1. VARIÁVEIS E IMPORTAÇÃO DE FONTES */
+/* ------------------------------------------- */
+
+/* Paleta de Cores Sugerida: */
+:root {
+    --primary-color: #0056b3;     /* Azul Marinho (Confiança, Profissionalismo) */
+    --secondary-color: #00d9a5;   /* Verde Ciano (Inovação, Energia) */
+    --text-dark: #333;            /* Texto Escuro Padrão */
+    --text-light: #fff;           /* Texto Claro */
+    --bg-light: #f4f7f6;          /* Fundo de Seção Clara */
+    --bg-primary: #e6f0ff;        /* Fundo de Seção Primária Leve */
+}
+
+/* Importação de Fontes do Google (Ex: Roboto e Roboto Slab para destaque) */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Roboto+Slab:wght@700&display=swap');
+
+/* ------------------------------------------- */
+/* 2. RESET E ESTILOS GLOBAIS */
+/* ------------------------------------------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--text-light);
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-color);
+}
+
+ul {
+    list-style: none;
+}
+
+h1, h2, h3 {
+    font-family: 'Roboto Slab', serif;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+    color: var(--text-dark);
+}
+
+/* Utilitário para limitar a largura do conteúdo */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 2rem;
+    overflow: hidden; /* Limpa floats, se necessário */
+}
+
+/* ------------------------------------------- */
+/* 3. ESTILOS DO CABEÇALHO (HEADER) E NAVEGAÇÃO */
+/* ------------------------------------------- */
+
+header {
+    background-color: var(--text-light);
+    color: var(--text-dark);
+    padding: 1rem 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Roboto Slab', serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+nav ul {
+    display: flex;
+}
+
+nav ul li a {
+    color: var(--text-dark);
+    padding: 0.5rem 1rem;
+    transition: color 0.3s, border-bottom 0.3s;
+    border-bottom: 3px solid transparent;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color: var(--secondary-color);
+    border-bottom: 3px solid var(--secondary-color);
+}
+
+/* ------------------------------------------- */
+/* 4. SEÇÕES E BOTÕES GERAIS */
+/* ------------------------------------------- */
+
+section {
+    padding: 4rem 0;
+    text-align: center;
+}
+
+/* Fundos Utilitários */
+.bg-light {
+    background-color: var(--bg-light);
+}
+
+.bg-primary {
+    background-color: var(--bg-primary);
+}
+
+/* Estilo para Botões */
+.btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    margin-top: 1rem;
+    border-radius: 5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+}
+
+.btn-primary:hover {
+    background-color: #004499; /* Azul um pouco mais escuro no hover */
+}
+
+.btn-secondary {
+    background-color: var(--secondary-color);
+    color: var(--text-dark);
+}
+
+.btn-secondary:hover {
+    background-color: #00bfa5; /* Verde um pouco mais escuro no hover */
+}
+
+/* ------------------------------------------- */
+/* 5. SEÇÃO HERO (DESTAQUE PRINCIPAL) */
+/* ------------------------------------------- */
+
+#hero {
+    padding: 6rem 0;
+    /* Aumenta a proeminência do Hero */
+}
+
+#hero h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    color: var(--primary-color);
+}
+
+#hero p {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+}
+
+/* ------------------------------------------- */
+/* 6. CARDS DE SERVIÇOS (featured-services) */
+/* ------------------------------------------- */
+
+.card-grid {
+    display: flex;
+    gap: 20px;
+    margin-top: 3rem;
+    text-align: left;
+}
+
+.card {
+    flex: 1; /* Distribui o espaço igualmente */
+    background: var(--text-light);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Efeito sutil ao passar o mouse */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+    color: var(--secondary-color);
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+/* ------------------------------------------- */
+/* 7. RODAPÉ (FOOTER) */
+/* ------------------------------------------- */
+
+footer {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    padding: 1.5rem 0;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* ------------------------------------------- */
+/* 8. MEDIA QUERIES (RESPONSIVIDADE) */
+/* ------------------------------------------- */
+
+@media (max-width: 768px) {
+    
+    /* Reorganiza o cabeçalho em telas pequenas */
+    header .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .logo {
+        margin-bottom: 1rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    nav ul li {
+        margin: 0.5rem 0;
+    }
+    
+    /* Altera o layout do grid de cards para empilhamento */
+    .card-grid {
+        flex-direction: column;
+    }
+    
+    .card {
+        margin-bottom: 1rem;
+        text-align: center; /* Centraliza texto nos cards em mobile */
+    }
+
+    #hero h1 {
+        font-size: 2rem;
+    }
+}</style>
+</html>
